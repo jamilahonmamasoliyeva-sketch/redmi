@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Redmi smartfonlari katalogi — 20 ta model, narxlar va qulay savat.">
+  <title>Redmi — Smartfonlar olami</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">Yangi Redmi modellari bilan tanishing <span>✦</span> Qulay tanlov, yorqin imkoniyatlar</div>
+  <header class="header" id="top">
+    <nav class="nav container" aria-label="Asosiy navigatsiya">
+      <a class="brand" href="#top" aria-label="Redmi bosh sahifa"><span class="brand-mark">mi</span><span>redmi<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menyuni ochish" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#top">Bosh sahifa</a>
+        <a href="#products">Smartfonlar</a>
+        <a href="#about">Afzalliklar</a>
+        <a href="#footer">Aloqa</a>
+      </div>
+      <button class="cart-trigger" id="cartOpen" aria-label="Savatni ochish">
+        <span class="cart-icon">🛒</span><span class="cart-label">Savat</span><b class="cart-count" id="cartCount">0</b>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> TEXNOLOGIYA SIZGA YAQIN</div>
+        <h1>Har kuningizga<br><em>yangi imkoniyat.</em></h1>
+        <p>O‘zingizga mos Redmi smartfonini toping. Kuchli kamera, uzoq ishlaydigan batareya va zamonaviy dizayn — barchasi bir joyda.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#products">Modellarni ko‘rish <span>↗</span></a>
+          <div class="hero-note"><strong>20</strong><span>ta model<br>bir katalogda</span></div>
+        </div>
+        <div class="hero-trust"><span>✓</span> Qulay tanlov <span>✓</span> Shaffof narxlar <span>✓</span> Zamonaviy dizayn</div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow"></div>
+        <div class="hero-phone hero-phone-back"><div class="camera-block"><i></i><i></i><i></i></div></div>
+        <div class="hero-phone hero-phone-front"><div class="screen-shine"></div><div class="screen-time">09:41</div><div class="screen-wave"></div></div>
+        <div class="float-chip chip-one">108 MP kamera</div>
+        <div class="float-chip chip-two">120 Hz ekran</div>
+        <div class="hero-caption">REDMI <span>—</span> POWER YOUR DAY</div>
+      </div>
+    </section>
+
+    <section class="benefits container" id="about">
+      <article><span class="benefit-icon">✦</span><div><b>Yorqin ekran</b><small>Ranglar va ravon tasvir</small></div></article>
+      <article><span class="benefit-icon">◉</span><div><b>Kuchli kamera</b><small>Har lahzani saqlang</small></div></article>
+      <article><span class="benefit-icon">⌁</span><div><b>Uzoq batareya</b><small>Kun davomida ishonchli</small></div></article>
+      <article><span class="benefit-icon">⚡</span><div><b>Tezkor ishlash</b><small>Kundalik vazifalar uchun</small></div></article>
+    </section>
+
+    <section class="catalog container" id="products">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span></span> REDMI KATALOGI</div><h2>O‘zingizga mosini <em>tanlang.</em></h2><p>20 ta smartfon modeli va ularning asosiy xususiyatlari.</p></div>
+        <div class="catalog-count"><b id="visibleCount">20</b><span> ta mahsulot</span></div>
+      </div>
+      <div class="catalog-tools">
+        <div class="search-box"><span>⌕</span><input type="search" id="searchInput" placeholder="Model nomini qidiring..." aria-label="Model qidirish"><kbd>⌘ K</kbd></div>
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="all">Barchasi</button>
+          <button class="filter" data-filter="flagship">Pro</button>
+          <button class="filter" data-filter="note">Note</button>
+          <button class="filter" data-filter="classic">Redmi</button>
+          <button class="filter" data-filter="budget">Hamyonbop</button>
+        </div>
+        <select id="sortSelect" aria-label="Saralash">
+          <option value="featured">Tavsiya etilgan</option>
+          <option value="low">Narx: arzondan</option>
+          <option value="high">Narx: qimmatdan</option>
+          <option value="name">Nomi bo‘yicha</option>
+        </select>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Hech narsa topilmadi</h3><p>Boshqa model nomini yozib ko‘ring.</p></div>
+      <p class="price-note">* Saytdagi narxlar taxminiy ko‘rsatkich bo‘lib, do‘kon va konfiguratsiyaga qarab farq qilishi mumkin.</p>
+    </section>
+
+    <section class="promo container">
+      <div><span class="promo-kicker">REDMI TANLOVI</span><h2>Texnologiya —<br>har bir lahzada.</h2><p>O‘zingizga mos smartfonni tanlang va yangi imkoniyatlarni kashf eting.</p><a href="#products">Katalogga qaytish <span>↗</span></a></div>
+      <div class="promo-art"><div class="promo-circle"></div><div class="promo-device"></div><span class="promo-star star-a">✳</span><span class="promo-star star-b">✦</span></div>
+    </section>
+  </main>
+
+  <footer id="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">mi</span><span>redmi<span class="brand-dot">.</span></span></a><p>Smartfonlar olami. O‘zingizga mos texnologiyani tanlang.</p><span class="copyright">© 2026 Redmi katalogi · Norasmiy demo loyiha</span></div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Savat" aria-hidden="true">
+    <div class="drawer-head"><div><span class="eyebrow"><span></span> BUYURTMANGIZ</span><h2>Savat <span id="drawerCount">(0)</span></h2></div><button class="close-cart" id="cartClose" aria-label="Yopish">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty"><span>🛒</span><h3>Savatingiz hozircha bo‘sh</h3><p>Yoqtirgan Redmi modelingizni savatga qo‘shing.</p></div></div>
+    <div class="cart-bottom"><div class="total-line"><span>Jami summa</span><strong id="cartTotal">0 so‘m</strong></div><button class="checkout-btn" id="checkoutBtn">Buyurtmani rasmiylashtirish <span>→</span></button><small>Demo sayt: buyurtma haqiqiy to‘lovni amalga oshirmaydi.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
